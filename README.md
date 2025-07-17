@@ -1,3 +1,6 @@
+.....
+
+
 # 🧠 Age Detection Using Deep Learning
 
 This project predicts a person’s age based on their facial image using a Convolutional Neural Network (CNN). It includes training the model on the UTKFace dataset and deploying it in a real-time webcam-based application.
